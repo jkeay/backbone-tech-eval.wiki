@@ -2,7 +2,7 @@ Because Github Pages is static we need to host our data somewhere else, I sugges
 https://firebase.google.com
 which supports SQL and there is a backbone supported binding called backbonefire to retrieve and set data using backbone
 https://github.com/firebase/backbonefire
----
+---  
 - requires Underscore is installed together with Backbone using:
 ```
 npm install backbone
