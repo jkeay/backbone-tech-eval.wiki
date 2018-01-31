@@ -1,8 +1,3 @@
-Because Github Pages is static we need to host our data somewhere else, I suggest:
-https://firebase.google.com
-which supports SQL and there is a backbone supported binding called backbonefire to retrieve and set data using backbone
-https://github.com/firebase/backbonefire
----  
 - requires Underscore is installed together with Backbone using:
 ```
 npm install backbone
@@ -18,3 +13,8 @@ npm install backbone
     - save: sends a local model/collection to the server
     - destroy: deletes a model/collection from the server
     - inherit Underscore methods
+
+Because Github Pages is static we need to host our data somewhere else, I suggest:
+https://firebase.google.com
+which supports SQL and there is a backbone supported binding called backbonefire to retrieve and set data using backbone
+https://github.com/firebase/backbonefire
